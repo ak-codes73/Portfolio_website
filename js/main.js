@@ -33,19 +33,19 @@ const POLICIES = [
   },
   {
     title: "Timeline",
-    text: "3-4 business days for single page and 7-8 business for full stack"
+    text: "Single-page websites are delivered in 3-4 business days, and full-stack projects in 7-8 business days."
   },
   {
     title: "Hosting and domain",
-    text: "For a custom domain the client has to pay according to their preference"
+    text: "Custom domain costs are not included and are to be borne by the client as per their preferred choice."
   },
   {
     title: "Cancellation and refunds",
-    text: "Cancellation is allowed but no refund of 50% advance payment"
+    text: "Cancellations are permitted; however, the 50% advance payment is non-refundable."
   },
   {
     title: "Support after delivery",
-    text: "Free support for 3 months after launching"
+    text: "Free support for 60 days after launching"
   }
 ];
 
