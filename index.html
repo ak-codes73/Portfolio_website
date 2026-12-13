@@ -31,25 +31,39 @@
 </head>
 
 <body>
+  <!-- Preloader (under 1.2s, skipped on reduced-motion) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-mark">AK Builds...</span>
+      <span class="preloader-bar"><span></span></span>
+    </div>
+  </div>
+
+  <!-- Scroll progress bar & desktop cursor glow -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- 1. NAVBAR -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Aryan Kedar, home">Aryan Kedar</a>
+      <a href="#top" class="brand" aria-label="Aryan Kedar, home">AK Builds</a>
 
       <nav id="site-nav" class="nav-links" aria-label="Main">
-        <a href="#about" data-nav>About</a>
-        <a href="#work" data-nav>Work</a>
+        <a href="#about" data-nav>About</a> 
+        <a href="#demo-work" data-nav>Demos</a>
+        <a href="#client-work" data-nav>Client Work</a>
+        <a href="#testimonials" data-nav data-nav-testimonials hidden>Testimonials</a>
         <a href="#services" data-nav>Services</a>
         <a href="#process" data-nav>Process</a>
         <a href="#contact" data-nav>Contact</a>
         <a class="btn btn-primary btn-sm nav-wa-mobile" data-wa="general" href="#contact" target="_blank"
-          rel="noopener">WhatsApp</a>
+          rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>WhatsApp</a>
       </nav>
 
-      <a class="btn btn-primary btn-sm nav-wa" data-wa="general" href="#contact" target="_blank"
-        rel="noopener">WhatsApp</a>
+      <a class="btn btn-primary btn-sm nav-wa btn-magnetic" data-wa="general" href="#contact" target="_blank"
+        rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>WhatsApp</a>
 
       <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"
         aria-controls="site-nav">
@@ -61,16 +75,20 @@
   <main id="main">
     <!-- 2. HERO -->
     <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-orb hero-orb-1" data-parallax="0.18"></span>
+        <span class="hero-orb hero-orb-2" data-parallax="-0.12"></span>
+      </div>
       <div class="container hero-inner">
-        <h1 class="hero-title reveal">Websites that bring customers to your business.</h1>
+        <h1 class="hero-title" data-split-words>Websites that bring customers to your business.</h1>
         <p class="hero-sub reveal">I design and build fast, mobile-friendly websites and online stores for local
           businesses and startups.</p>
         <div class="hero-actions reveal">
-          <a class="btn btn-primary" data-wa="general" href="#contact" target="_blank" rel="noopener">Chat on
+          <a class="btn btn-primary btn-magnetic" data-wa="general" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Chat on
             WhatsApp</a>
-          <a class="btn btn-outline" href="#work">See my work</a>
+          <a class="btn btn-outline btn-magnetic" href="#demo-work">See my work</a>
         </div>
-        <ul class="chips reveal" aria-label="Highlights">
+        <ul class="chips reveal" data-stagger aria-label="Highlights">
           <li class="chip">Real client project live</li>
           <li class="chip">Mobile-first design</li>
           <li class="chip">Clear quote before work starts</li>
@@ -105,49 +123,26 @@
       </div>
     </section>
 
-    <!-- 3. WORK -->
-    <section class="section" id="work" aria-labelledby="work-title">
+    <!-- 3A. DEMO AND CONCEPT PROJECTS -->
+    <section class="section" id="demo-work" aria-labelledby="demo-work-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">Work</p>
-          <h2 id="work-title">Projects I've built</h2>
-          <p class="section-sub">One real client site, and two projects that are clearly labelled as concept or demo
-            work.</p>
+          <p class="eyebrow">Demos &amp; Concepts</p>
+          <h2 id="demo-work-title">Demo and Concept Projects</h2>
+          <p class="section-sub">Self-initiated concepts and demos built to show design, interactivity, and full-stack capability.</p>
         </header>
 
         <div class="carousel reveal" id="work-carousel" role="region" aria-roledescription="carousel"
-          aria-label="Projects">
+          aria-label="Demo and concept projects">
           <div class="carousel-track" id="work-track" tabindex="0">
-            <article class="card project" aria-label="Project 1 of 4">
-              <div class="shot">
-                <img src="/assets/images/kedar-farmhouse.png" alt="Screenshot of the Kedar Farmhouse booking website"
-                  loading="lazy" width="800" height="500">
-                <div class="shot-placeholder" aria-hidden="true"><span>Kedar Farmhouse</span></div>
-              </div>
-              <div class="card-body">
-                <span class="status status-live">Real client project</span>
-                <h3>Kedar Farmhouse</h3>
-                <p>A booking-focused one-page site for a private farmhouse near Mumbai, with gallery, stay options, FAQ
-                  and WhatsApp enquiries.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>Vercel</li>
-                </ul>
-                <a class="btn btn-outline btn-block" href="https://kedar-farmhouse.vercel.app" target="_blank"
-                  rel="noopener">View live site</a>
-              </div>
-            </article>
-
-            <article class="card project" aria-label="Project 2 of 4">
+            <article class="card project" data-tilt aria-label="Project 1 of 3">
               <div class="shot">
                 <img src="/assets/images/in-forge-gym-demo.png"
                   alt="Screenshot of the IronForge Fitness gym website concept" loading="lazy" width="800" height="500">
                 <div class="shot-placeholder" aria-hidden="true"><span>IronForge Fitness</span></div>
               </div>
               <div class="card-body">
-                <span class="status">Concept project</span>
+                <span class="status">Concept</span>
                 <h3>IronForge Fitness</h3>
                 <p>A premium multi-page gym website concept with a dark neon theme, heavy scroll animations, a members'
                   reviews and transformation page, working fitness calculators (BMI, calories, protein, macros) and a
@@ -164,7 +159,7 @@
               </div>
             </article>
 
-            <article class="card project" aria-label="Project 3 of 4">
+            <article class="card project" data-tilt aria-label="Project 2 of 3">
               <div class="shot">
                 <img src="/assets/images/foodexpress.png"
                   alt="Screenshot of the FoodExpress cafe delivery website concept" loading="lazy" width="800"
@@ -172,7 +167,7 @@
                 <div class="shot-placeholder" aria-hidden="true"><span>FoodExpress</span></div>
               </div>
               <div class="card-body">
-                <span class="status">Concept project</span>
+                <span class="status">Concept</span>
                 <h3>FoodExpress</h3>
                 <p>A food delivery website concept for a cafe.</p>
                 <ul class="tags" aria-label="Technologies">
@@ -184,14 +179,14 @@
               </div>
             </article>
 
-            <article class="card project" aria-label="Project 4 of 4">
+            <article class="card project" data-tilt aria-label="Project 3 of 3">
               <div class="shot">
                 <img src="/assets/images/my-shop-store.png" alt="Screenshot of the My Shop Store full-stack demo"
                   loading="lazy" width="800" height="500">
                 <div class="shot-placeholder" aria-hidden="true"><span>My Shop Store</span></div>
               </div>
               <div class="card-body">
-                <span class="status">Full-stack demo</span>
+                <span class="status">Demo</span>
                 <h3>My Shop Store</h3>
                 <p>An online store with an admin dashboard, UPI payment verification and real-time orders.</p>
                 <ul class="tags" aria-label="Technologies">
@@ -200,7 +195,7 @@
                   <li>Tailwind</li>
                 </ul>
                 <a class="btn btn-outline btn-block" href="https://my-shop-store-23.vercel.app/" target="_blank"
-                  rel="noopener">View concept</a>
+                  rel="noopener">View demo</a>
               </div>
             </article>
           </div>
@@ -223,6 +218,84 @@
       </div>
     </section>
 
+    <!-- 3B. REAL CLIENT WORK -->
+    <section class="section" id="client-work" aria-labelledby="client-work-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Client Work</p>
+          <h2 id="client-work-title">Real Client Work</h2>
+          <p class="section-sub">Live websites delivered for real, paying clients.</p>
+        </header>
+
+        <div class="client-work-grid">
+          <article class="card project reveal" data-tilt>
+            <div class="shot">
+              <img src="/assets/images/kedar-farmhouse.png" alt="Screenshot of the Kedar Farmhouse booking website"
+                loading="lazy" width="800" height="500">
+              <div class="shot-placeholder" aria-hidden="true"><span>Kedar Farmhouse</span></div>
+            </div>
+            <div class="card-body">
+              <span class="status status-live">Real client project</span>
+              <h3>Kedar Farmhouse</h3>
+              <p>A booking-focused one-page site for a private farmhouse near Mumbai, with gallery, stay options, FAQ
+                and WhatsApp enquiries.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Vercel</li>
+              </ul>
+              <a class="btn btn-outline btn-block" href="https://kedar-farmhouse.vercel.app" target="_blank"
+                rel="noopener">View live site</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3C. TESTIMONIALS (controlled by SHOW_TESTIMONIALS & TESTIMONIAL in js/main.js) -->
+    <section class="section" id="testimonials" hidden aria-labelledby="testimonials-title">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="testimonials-title">What clients say</h2>
+        </header>
+
+        <article class="card testimonial-card reveal" data-tilt>
+          <div class="testimonial-top">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z" />
+              </svg>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z" />
+              </svg>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z" />
+              </svg>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z" />
+              </svg>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z" />
+              </svg>
+            </div>
+          </div>
+
+          <blockquote class="testimonial-quote" id="testimonial-quote"></blockquote>
+
+          <div class="testimonial-author">
+            <img class="testimonial-photo" id="testimonial-photo" src="" alt="" width="48" height="48" hidden>
+            <div>
+              <p class="testimonial-name" id="testimonial-name"></p>
+              <p class="testimonial-role" id="testimonial-role"></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- 4. SERVICES -->
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="container">
@@ -232,8 +305,8 @@
           <p class="section-sub">Simple options. Clear starting prices.</p>
         </header>
 
-        <div class="grid grid-3">
-          <article class="card service reveal">
+        <div class="services-grid reveal" data-stagger>
+          <article class="card service" data-tilt>
             <h3>Single-Page Website</h3>
             <p class="price">Starting from ₹4,999</p>
             <ul class="checks">
@@ -244,11 +317,11 @@
               <li>Deployment on Vercel</li>
               <li>2 rounds of revisions</li>
             </ul>
-            <a class="btn btn-primary btn-block" data-wa="single" href="#contact" target="_blank" rel="noopener">Get a
+            <a class="btn btn-primary btn-block" data-wa="single" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Get a
               quote</a>
           </article>
 
-          <article class="card service reveal">
+          <article class="card service" data-tilt>
             <h3>Multi-Page Website</h3>
             <p class="price">Starting from ₹9,999</p>
             <ul class="checks">
@@ -259,11 +332,11 @@
               <li>Custom Domain Deployment</li>
               <li>Dedicated features pages</li>
             </ul>
-            <a class="btn btn-primary btn-block" data-wa="single" href="#contact" target="_blank" rel="noopener">Get a
+            <a class="btn btn-primary btn-block" data-wa="multi" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Get a
               quote</a>
           </article>
 
-          <article class="card service reveal">
+          <article class="card service" data-tilt>
             <h3>Full-Stack Website / Online Store</h3>
             <p class="price">Starting from ₹29,999</p>
             <ul class="checks">
@@ -274,11 +347,11 @@
               <li>UPI payment verification flow</li>
               <li>Deployment</li>
             </ul>
-            <a class="btn btn-primary btn-block" data-wa="fullstack" href="#contact" target="_blank" rel="noopener">Get
+            <a class="btn btn-primary btn-block" data-wa="fullstack" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Get
               a quote</a>
           </article>
 
-          <article class="card service reveal">
+          <article class="card service" data-tilt>
             <h3>Extra Features and Support</h3>
             <p class="price">Let's talk</p>
             <ul class="checks">
@@ -286,7 +359,7 @@
               <li>Redesigns</li>
               <li>Monthly maintenance</li>
             </ul>
-            <a class="btn btn-primary btn-block" data-wa="extras" href="#contact" target="_blank" rel="noopener">Get a
+            <a class="btn btn-primary btn-block" data-wa="extras" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Get a
               quote</a>
           </article>
         </div>
@@ -302,24 +375,25 @@
         <header class="section-head reveal">
           <p class="eyebrow">Process</p>
           <h2 id="process-title">How we'll work together</h2>
+          <p class="process-note">Simple steps, clear updates, and no surprises on price.</p>
           <p class="section-sub">Five clear steps from first message to launch.</p>
         </header>
 
         <!-- Part A: timeline -->
-        <ol class="timeline reveal">
-          <li><span class="step-num" aria-hidden="true">1</span>
+        <ol class="timeline reveal" data-stagger>
+          <li data-tilt><span class="step-num" aria-hidden="true">1</span>
             <h3>Discuss your needs</h3>
           </li>
-          <li><span class="step-num" aria-hidden="true">2</span>
+          <li data-tilt><span class="step-num" aria-hidden="true">2</span>
             <h3>Plan and design</h3>
           </li>
-          <li><span class="step-num" aria-hidden="true">3</span>
+          <li data-tilt><span class="step-num" aria-hidden="true">3</span>
             <h3>Build</h3>
           </li>
-          <li><span class="step-num" aria-hidden="true">4</span>
+          <li data-tilt><span class="step-num" aria-hidden="true">4</span>
             <h3>Review and changes</h3>
           </li>
-          <li><span class="step-num" aria-hidden="true">5</span>
+          <li data-tilt><span class="step-num" aria-hidden="true">5</span>
             <h3>Launch and support</h3>
           </li>
         </ol>
@@ -330,7 +404,7 @@
           <p class="policies-sub">So we both know what to expect.</p>
           <div class="accordion" id="policies-list"></div>
           <p class="policies-foot">Questions about any of this? <a data-wa="policies" href="#contact" target="_blank"
-              rel="noopener">Message me on WhatsApp.</a></p>
+              rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Message me on WhatsApp.</a></p>
         </div>
       </div>
     </section>
@@ -342,13 +416,13 @@
           <h2 id="contact-title">Let's build your website.</h2>
           <p class="section-sub">Tell me about your business and I'll reply with a clear plan and quote.</p>
 
-          <a class="btn btn-primary btn-lg" data-wa="general" href="#contact" target="_blank" rel="noopener">Chat on
+          <a class="btn btn-primary btn-lg" data-wa="general" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.08.89.9-3-.2-.31a8.2 8.2 0 1 1 6.88 3.76Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.3-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.47-.29Z"/></svg>Chat on
             WhatsApp</a>
 
           <p class="contact-links">
-            <a id="email-link" href="#contact">Email</a>
+            <a id="email-link" href="#contact"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 3.2V18h16V7.2l-7.4 4.93a1.1 1.1 0 0 1-1.2 0L4 7.2ZM19.1 6H4.9L12 10.73 19.1 6Z"/></svg><span class="link-text">Email</span></a>
             <span aria-hidden="true">·</span>
-            <a id="instagram-link" href="#contact" target="_blank" rel="noopener">Instagram</a>
+            <a id="instagram-link" href="#contact" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>Instagram</a>
           </p>
         </div>
       </div>
@@ -364,15 +438,16 @@
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="#about">About</a>
-        <a href="#work">Work</a>
+        <a href="#demo-work">Demos</a>
+        <a href="#client-work">Client Work</a>
         <a href="#services">Services</a>
         <a href="#process">Process</a>
         <a href="#contact">Contact</a>
         <a href="https://portfolio-website-delta-ten-23.vercel.app/" target="_blank"
-          style="color: var(--accent); margin-left: 3rem;" rel="noopener">View my professional
+          style="color: var(--accent);" rel="noopener">View my professional
           work</a>
       </nav>
-      <p class="footer-copy" style="margin-left: 3rem;">© 2026 Aryan Kedar</p>
+      <p class="footer-copy">© 2026 Aryan Kedar</p>
 
     </div>
   </footer>
