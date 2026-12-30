@@ -62,6 +62,33 @@ const TESTIMONIAL = {
   photo: ""
 };
 
+/* ---------- New Year Offer (auto-expires after expiresAt) ---------- */
+const NEW_YEAR_OFFER = {
+  expiresAt: "2027-01-10T23:59:59+05:30",
+  bannerText: "🎉 New Year Offer: Save up to ₹5,000 on your website. Book by 10 January 2027.",
+  termsText: "Offer valid on bookings confirmed with a 40% advance by 10 January 2027. Prices are starting prices; extra features are quoted separately.",
+  plans: {
+    single: {
+      name: "Single-Page Website",
+      oldPrice: "₹4,999",
+      newPrice: "₹3,999",
+      saveText: "Save ₹1,000"
+    },
+    multi: {
+      name: "Multi-Page Website",
+      oldPrice: "₹9,999",
+      newPrice: "₹7,999",
+      saveText: "Save ₹2,000"
+    },
+    fullstack: {
+      name: "Full-Stack Website / Online Store",
+      oldPrice: "₹29,999",
+      newPrice: "₹24,999",
+      saveText: "Save ₹5,000"
+    }
+  }
+};
+
 /* ==========================================================
    Code below: no need to edit
    ========================================================== */
@@ -512,8 +539,51 @@ function setupCarousel() {
   update();
 }
 
+/* ---------- New Year Offer ---------- */
+function isOfferActive() {
+  const end = Date.parse(NEW_YEAR_OFFER.expiresAt);
+  return !isNaN(end) && Date.now() <= end;
+}
+
+function setupNewYearOffer() {
+  const active = isOfferActive();
+  const banner = document.getElementById("offer-banner");
+  const bannerText = document.getElementById("offer-banner-text");
+  const terms = document.getElementById("offer-terms");
+
+  if (banner) {
+    if (bannerText) bannerText.textContent = NEW_YEAR_OFFER.bannerText;
+    banner.hidden = !active;
+  }
+  if (terms) {
+    terms.textContent = NEW_YEAR_OFFER.termsText;
+    terms.hidden = !active;
+  }
+
+  Object.keys(NEW_YEAR_OFFER.plans).forEach(function (key) {
+    const plan = NEW_YEAR_OFFER.plans[key];
+    const card = document.querySelector('[data-plan="' + key + '"]');
+    if (card) {
+      const meta = card.querySelector(".price-meta");
+      const oldEl = card.querySelector(".price-old");
+      const saveEl = card.querySelector(".save-badge");
+      const priceEl = card.querySelector(".price");
+
+      if (meta) meta.hidden = !active;
+      if (oldEl) oldEl.textContent = plan.oldPrice;
+      if (saveEl) saveEl.textContent = plan.saveText;
+      if (priceEl) priceEl.textContent = "Starting from " + (active ? plan.newPrice : plan.oldPrice);
+    }
+
+    if (active) {
+      WA_MESSAGES[key] = "Hi Aryan, I'd like to book the " + plan.name + " under the New Year Offer (" + plan.newPrice + ").";
+    }
+  });
+}
+
 /* ---------- Init ---------- */
 document.addEventListener("DOMContentLoaded", function () {
+  setupNewYearOffer();
   setupContactLinks();
   setupMenu();
   renderTestimonial();

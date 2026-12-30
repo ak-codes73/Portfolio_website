@@ -305,10 +305,20 @@
           <p class="section-sub">Simple options. Clear starting prices.</p>
         </header>
 
+        <div class="offer-banner reveal" id="offer-banner" hidden>
+          <p id="offer-banner-text">🎉 New Year Offer: Save up to ₹5,000 on your website. Book by 10 January 2027.</p>
+        </div>
+
         <div class="services-grid reveal" data-stagger>
-          <article class="card service" data-tilt>
+          <article class="card service" data-tilt data-plan="single">
             <h3>Single-Page Website</h3>
-            <p class="price">Starting from ₹4,999</p>
+            <div class="price-block">
+              <div class="price-meta" hidden>
+                <span class="price-old">₹4,999</span>
+                <span class="save-badge">Save ₹1,000</span>
+              </div>
+              <p class="price">Starting from ₹4,999</p>
+            </div>
             <ul class="checks">
               <li>Custom design</li>
               <li>Mobile-friendly layout</li>
@@ -321,9 +331,15 @@
               quote</a>
           </article>
 
-          <article class="card service" data-tilt>
+          <article class="card service" data-tilt data-plan="multi">
             <h3>Multi-Page Website</h3>
-            <p class="price">Starting from ₹9,999</p>
+            <div class="price-block">
+              <div class="price-meta" hidden>
+                <span class="price-old">₹9,999</span>
+                <span class="save-badge">Save ₹2,000</span>
+              </div>
+              <p class="price">Starting from ₹9,999</p>
+            </div>
             <ul class="checks">
               <li>Premium custom design</li>
               <li>Fully responsive layout</li>
@@ -336,9 +352,15 @@
               quote</a>
           </article>
 
-          <article class="card service" data-tilt>
+          <article class="card service" data-tilt data-plan="fullstack">
             <h3>Full-Stack Website / Online Store</h3>
-            <p class="price">Starting from ₹29,999</p>
+            <div class="price-block">
+              <div class="price-meta" hidden>
+                <span class="price-old">₹29,999</span>
+                <span class="save-badge">Save ₹5,000</span>
+              </div>
+              <p class="price">Starting from ₹29,999</p>
+            </div>
             <ul class="checks">
               <li>Admin dashboard</li>
               <li>Database</li>
@@ -363,6 +385,9 @@
               quote</a>
           </article>
         </div>
+
+        <p class="offer-terms reveal" id="offer-terms" hidden>Offer valid on bookings confirmed with a 40% advance by
+          10 January 2027. Prices are starting prices; extra features are quoted separately.</p>
 
         <p class="note reveal">*Prices are in INR and depend on pages and features. International clients: message me for
           a quote. You'll receive a clear quote before any work begins.</p>

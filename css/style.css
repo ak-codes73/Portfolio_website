@@ -857,6 +857,60 @@ a:hover .icon {
   letter-spacing: -0.02em;
 }
 
+/* ---------- New Year Offer ---------- */
+.offer-banner {
+  margin-bottom: 22px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.08);
+  color: var(--text);
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.price-block {
+  margin: 12px 0 20px;
+}
+
+.price-block .price {
+  margin: 0;
+}
+
+.price-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.price-old {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.save-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.offer-terms {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  max-width: 760px;
+}
+
 .checks {
   display: grid;
   gap: 10px;
@@ -1463,6 +1517,14 @@ a:hover .icon {
     font-size: 1.48rem;
     font-weight: 800;
     margin: 12px 0 18px;
+  }
+
+  .services-grid .price-block {
+    margin: 12px 0 18px;
+  }
+
+  .services-grid .price-block .price {
+    margin: 0;
   }
 
   .services-grid .checks {
